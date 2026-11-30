@@ -33,4 +33,17 @@ public class Person {
     public String toString(){
         return "Person: "+name+ " age "+age;
     }
+    @Override
+    public boolean equals(Object object){
+        //is object actually a Person?
+        if(!(object instanceof Person)){
+            return false;
+        } else if(this == object){
+            //same memory. literally same object
+            return true;
+        } else {
+            Person p = (Person)object;
+            return name.equals(p.name) && age == p.age;
+        }
+    }
 }

@@ -30,6 +30,7 @@ exams/
 quizzes/
 exercises/
 labs/
+develop/
 
 # Mac Garbage
 .DS_Store

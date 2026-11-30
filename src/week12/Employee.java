@@ -28,6 +28,15 @@ public abstract class Employee extends Person {
         return age > 18;
     }
     public abstract double getPay();//{
-//        return 0;
-//    }
+
+    public boolean equals(Object object){
+      if(!(object instanceof Employee)){
+            return false;
+        } else if(super.equals(object)){
+            Employee e = (Employee) object;
+            return id == e.id;
+        } else {
+            return false;
+        }
+    }
 }
