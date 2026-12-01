@@ -5,7 +5,7 @@
  * Name: Your Name
  * Created: 11/30/2026
  */
-package week14;
+package week14.exceptions;
 
 import java.util.Scanner;
 

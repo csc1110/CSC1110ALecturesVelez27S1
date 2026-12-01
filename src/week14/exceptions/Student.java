@@ -5,7 +5,7 @@
  * Name: Your Name
  * Created: 11/30/2026
  */
-package week14;
+package week14.exceptions;
 
 public class Student {
     private String name;
